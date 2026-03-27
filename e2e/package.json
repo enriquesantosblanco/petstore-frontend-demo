@@ -1,0 +1,13 @@
+{
+  "name": "petstore-e2e-tests",
+  "version": "1.0.0",
+  "description": "Playwright functional tests for PetStore frontend",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.44.0"
+  }
+}
